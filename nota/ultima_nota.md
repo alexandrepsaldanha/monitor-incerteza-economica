@@ -1,14 +1,14 @@
-# Monitor de incerteza econômica: IIE-Br de out/26
+# Monitor de incerteza econômica: IIE-Br de nov/26
 
 *Leitura mensal do Indicador de Incerteza da Economia (FGV IBRE).*
 
 ## Destaques
 
-- **IIE-Br de out/26: 109,0 pontos** (−1,8 no mês), acima da média, a menos de 1 desvio-padrão. Na média móvel de três meses, 110,5 pontos (−0,1).
-- **Mídia: 108,8 pontos** (−2,8), contribuição de −2,4 ponto para a variação do índice.
-- **Expectativa: 106,1 pontos** (+2,9), contribuição de +0,6 ponto.
+- **IIE-Br de nov/26: 119,6 pontos** (+10,6 no mês), entre 1 e 2 desvios-padrão acima da média. Na média móvel de três meses, 113,1 pontos (+2,6).
+- **Mídia: 117,4 pontos** (+8,6), contribuição de +7,5 ponto para a variação do índice.
+- **Expectativa: 120,1 pontos** (+14,0), contribuição de +3,1 ponto.
 - O componente que mais moveu o índice no mês foi **Mídia**.
-- Nos últimos 12 meses, o IIE-Br variou entre 104,5 e 117,2 pontos. O nível atual supera 60% dos meses desde 2000.
+- Nos últimos 12 meses, o IIE-Br variou entre 104,5 e 119,6 pontos. O nível atual supera 86% dos meses desde 2000.
 
 ## Leitura
 
