@@ -12,11 +12,11 @@
 
 ## Leitura
 
-*Leitura referente ao IIE-Br de outubro de 2026.*
+*Leitura referente ao IIE-Br de novembro de 2026.*
 
-O Indicador de Incerteza da Economia caiu 1,8 ponto em outubro, para 109,0. A janela de coleta (26/09 a 25/10) captou o 1º turno das eleições gerais e a aprovação da PEC da 6×1 no Senado, mas o resultado final da eleição, conhecido na noite de 25/10, só entra no índice de novembro. Desde 2002, é a primeira vez que o 2º turno cai dentro da janela de outubro.
+O Indicador de Incerteza da Economia subiu 10,6 pontos em novembro, para 119,6, o maior nível desde julho de 2022. É a primeira leitura com o resultado do 2º turno dentro da janela de coleta (26/10 a 25/11). A alta foi disseminada: a Mídia subiu 8,6 pontos e contribuiu com 7,5 pontos; a Expectativa subiu 14,0 pontos, para 120,1, e contribuiu com 3,1 pontos, com maior dispersão das projeções do Focus para câmbio e inflação.
 
-Em outubro de 2022, o índice subiu levemente (+0,3), puxado pela Mídia (+1,7), enquanto a Expectativa caiu (−5,8). Em 2026, foi o inverso: a Mídia recuou 2,8 pontos e respondeu por −2,4 ponto da variação, e a Expectativa subiu 2,9 pontos (+0,6 ponto no índice), com maior dispersão das projeções do Focus para câmbio e juros. Como o índice não separa os temas da cobertura, a queda não pode ser atribuída a um evento específico.
+O padrão difere do de 2022, quando o 2º turno também caiu na janela de novembro: naquele mês, o índice ficou praticamente estável (+0,1), e a alta da Expectativa só veio em dezembro (+12,8). Como o índice não separa os temas da cobertura, a alta não pode ser atribuída a um evento específico.
 
 ## Eventos recentes marcados
 
